@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Social Media Chat UI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #eceff1;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.chat-container {
+    width: 360px;
+    height: 560px;
+    background: #ffffff;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+/* Header */
+.chat-header {
+    background: #075e54;
+    color: #ffffff;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.chat-header img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+.chat-header h4 {
+    font-size: 16px;
+}
+
+/* Messages */
+.chat-body {
+    flex: 1;
+    padding: 15px;
+    overflow-y: auto;
+    background: #e5ddd5;
+}
+
+.message {
+    max-width: 75%;
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.message.sent {
+    background: #dcf8c6;
+    margin-left: auto;
+    border-bottom-right-radius: 0;
+}
+
+.message.received {
+    background: #ffffff;
+    margin-right: auto;
+    border-bottom-left-radius: 0;
+}
+
+/* Footer */
+.chat-footer {
+    display: flex;
+    padding: 10px;
+    background: #f0f0f0;
+}
+
+.chat-footer input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.chat-footer button {
+    margin-left: 10px;
+    padding: 10px 15px;
+    border-radius: 50%;
+    border: none;
+    background: #075e54;
+    color: #ffffff;
+    cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="chat-container">
+
+    <!-- Header -->
+    <div class="chat-header">
+        <img src="https://i.pravatar.cc/150?img=3" alt="User">
+        <h4>John Doe</h4>
+    </div>
+
+    <!-- Chat Body -->
+    <div class="chat-body">
+        <div class="message received">Hi! How are you?</div>
+        <div class="message sent">I'm good. What about you?</div>
+        <div class="message received">Doing great 😊</div>
+        <div class="message sent">Nice to hear!</div>
+    </div>
+
+    <!-- Footer -->
+    <div class="chat-footer">
+        <input type="text" placeholder="Type a message...">
+        <button>➤</button>
+    </div>
+
+</div>
+
+</body>
+</html>
